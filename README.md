@@ -1,5 +1,23 @@
 # Dreamy Core
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`ServiceLocator.Register`](Runtime/ServiceLocator/ServiceLocator.cs)
+- [`ServiceLocator.Get`](Runtime/ServiceLocator/ServiceLocator.cs)
+- [`ServiceLocator.TryGet`](Runtime/ServiceLocator/ServiceLocator.cs)
+- [`ServiceLocator.IsRegistered`](Runtime/ServiceLocator/ServiceLocator.cs)
+- [`ServiceLocator.Unregister`](Runtime/ServiceLocator/ServiceLocator.cs)
+
+**Asmdef:** `Dreamy.Core.Runtime`.
+
+**Dependency:** .
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Package thuộc Dreamy Game Studio. Hướng dẫn dưới đây mô tả cấu trúc, cách cài vào project và tích hợp ở root/scene.
 
 ## Cài package
